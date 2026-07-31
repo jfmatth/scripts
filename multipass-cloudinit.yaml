@@ -14,7 +14,7 @@ users:
 
 package_update: true
 package_upgrade: true
-package_reboot_if_required: false
+package_reboot_if_required: true
 packages:
   - linux-azure
 
