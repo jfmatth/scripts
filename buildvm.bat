@@ -6,7 +6,7 @@
 :: %2 - Type of VM
 :: %3 - image name to use (ubuntu version)
 
-set CI=C:\users\jmatthew\dev\scripts\multipass-cloudinit.yaml
+set CI=%USERPROFILE%\scripts\multipass-cloudinit.yaml
 
 :: fail if parameters are blank
 IF "%1"=="" GOTO help
@@ -14,7 +14,7 @@ IF "%2"=="" GOTO help
 
 
 :: DEFAULTS
-SET cloudinit=multipass-cloudinit.yaml
+SET cloudinit=%CI%
 SET name=%1
 SET image=%3
 
